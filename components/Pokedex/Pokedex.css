@@ -1,0 +1,8 @@
+.pokedex{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+body{
+    background: #e4efd8;
+}

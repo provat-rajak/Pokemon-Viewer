@@ -1,0 +1,19 @@
+.pokemoList{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.pokemonDisplay{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.controlls button{
+  padding: 0.5rem 1rem;
+  margin-left: 1rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  cursor: pointer;
+}

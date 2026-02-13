@@ -1,0 +1,23 @@
+.pokemonName{
+    font-size: 2rem;
+    color: black;
+}
+.pokemonDetails{
+    font-size: 1.5rem;
+}
+.pokemonTypes{
+    display: flex;
+    margin-top: 2rem;
+    gap: 3rem;
+    font-size: large;
+} 
+.pokemonTypes div{
+    border: 1px solid gainsboro;
+    border-radius: 15px;
+    padding: 1rem;
+    background-color:gainsboro;
+}
+.pokemonImage{
+    margin-top: 5rem;
+    max-height: 500px;
+}
